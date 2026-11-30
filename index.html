@@ -59,17 +59,18 @@
 <body>
     <div class="container">
         <h1>Privacy Policy - EffortList</h1>
-        <p class="effective-date">Effective Date: September 4, 2025</p>
+        <p class="effective-date">Effective Date: November 30, 2026</p>
 
         <h2>Introduction</h2>
         <p>This Privacy Policy describes how EffortList ("the App") collects, uses, and shares information about you when you use our services. We respect your privacy and are committed to protecting your personal data.</p>
 
         <h2>Information We Collect</h2>
-        <p>We collect minimal information necessary to provide you with our services:</p>
+        <p>EffortList keeps your lists on your device. When you use online sync, we also process:</p>
         <ul>
-            <li><strong>Usage Data:</strong> We may collect information about how you interact with the App, including features you use and actions you take.</li>
-            <li><strong>Device Information:</strong> We may collect device-specific information such as your device model, operating system version, and unique device identifiers.</li>
-            <li><strong>Crash Reports:</strong> If the App crashes, we may collect crash logs to help us improve the App's stability.</li>
+            <li><strong>Tasks and projects:</strong> Project and task names, subtasks, and details such as completion status, list order, and modification times. We use these details to sync your lists and reconcile edits across devices.</li>
+            <li><strong>Account information:</strong> Firebase Authentication assigns a user ID, including when you sign in anonymously. If you use Sign in with Apple, Firebase may receive the email address or private relay address Apple supplies for your account.</li>
+            <li><strong>Device identifier:</strong> Synced records can include an app vendor-scoped device identifier so EffortList can tell which device made a change and avoid repeating it. This is not an advertising identifier.</li>
+            <li><strong>Technical diagnostics:</strong> Firebase Authentication can collect SDK diagnostics, such as app, operating system, and device information, to monitor and improve the service.</li>
         </ul>
 
         <h2>How We Use Information</h2>
@@ -83,10 +84,11 @@
         </ul>
 
         <h2>Data Storage</h2>
-        <p>All data is stored locally on your device. We do not transmit or store your personal information on external servers unless explicitly stated for specific features.</p>
+        <p>When you use online sync, Google Firebase Realtime Database stores your synced records under your Firebase account ID. EffortList uses that ID to load and update the right lists across devices. Google processes this data to provide Firebase Authentication and Realtime Database.</p>
+        <p>The app’s “Delete Online Storage” control requests deletion of the synced lists and signs you out. This does not delete local lists or your sign-in account. If you sign in again, local lists may sync back to online storage. For account or data requests, contact us using the email below.</p>
 
         <h2>Information Sharing</h2>
-        <p>We do not sell, trade, or rent your personal information to third parties. We may share your information only in the following circumstances:</p>
+        <p>We do not sell, trade, or rent your personal information to third parties. We use Google Firebase as described above. We may also share your information in the following circumstances:</p>
         <ul>
             <li>With your consent</li>
             <li>To comply with legal obligations</li>
@@ -95,6 +97,7 @@
         </ul>
 
         <h2>Third-Party Services</h2>
+        <p>See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> for more about Google’s Firebase services.</p>
         <p>The App may contain links to third-party websites or services. We are not responsible for the privacy practices of these third parties, and we encourage you to review their privacy policies.</p>
 
         <h2>Children's Privacy</h2>
